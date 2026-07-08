@@ -8,10 +8,9 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// https://vite.dev/config/
 export default defineConfig({
-  // اضافه کردن خط base برای آدرس‌دهی صحیح در گیت‌هاب
-  base: "/time-tracker/", 
+  // این تغییر باعث می‌شود فایل‌ها همیشه کنار فایل اصلی پیدا شوند
+  base: "", 
   
   plugins: [react(), tailwindcss(), viteSingleFile()],
   resolve: {
