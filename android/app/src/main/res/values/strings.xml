@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MWP</string>
+    <string name="title_activity_main">MWP</string>
+    <string name="package_name">com.MODERNWORKPLANNER.app</string>
+    <string name="custom_url_scheme">com.MODERNWORKPLANNER.app</string>
+</resources>
